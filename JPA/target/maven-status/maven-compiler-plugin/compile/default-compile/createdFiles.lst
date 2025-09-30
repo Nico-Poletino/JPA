@@ -1,0 +1,8 @@
+org\example\Doctor.class
+org\example\Medication.class
+org\example\BaseEntity.class
+org\example\MedicalService.class
+org\example\Consultation.class
+org\example\Main.class
+org\example\Patient.class
+org\example\MedicalRecord.class
